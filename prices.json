@@ -1,0 +1,5 @@
+[
+  { "item": "Chitin Helmet", "server": "ZERO3", "buy": 120, "sell": 150 },
+  { "item": "Chitin Helmet", "server": "ZERO4", "buy": 130, "sell": 160 },
+  { "item": "Shard", "server": "ZERO3", "buy": 95, "sell": 110 }
+]
